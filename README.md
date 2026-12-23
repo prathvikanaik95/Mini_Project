@@ -1,4 +1,6 @@
 # US Road Accident Analysis Using Apache PySpark
+STUDENT NAME:PRATHVIKA K NAIK
+USN:4SF25CI114_3A
 
 ## Problem statement
 Process and analyze a large real-world traffic accident CSV using Apache Spark. The project examines dataset structure and quality, detects malformed records, applies a justified schema, cleans and transforms the data, validates the result, and stores the processed dataset in Parquet format.
